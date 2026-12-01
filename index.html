@@ -21,8 +21,9 @@
 
   .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;
     align-items:center;padding:0 24px 8vh;text-align:center;position:relative}
-  .hero h1{font-size:clamp(26px,6.4vw,42px);letter-spacing:.16em;margin:0 0 12px;
-    font-weight:400;text-shadow:0 0 26px rgba(190,220,255,.35)}
+  .hero h1{font-size:clamp(22px,7.4vw,42px);letter-spacing:.1em;margin:0 0 12px;line-height:1.45;
+    font-weight:400;text-shadow:0 0 26px rgba(190,220,255,.35);
+    max-width:100%;padding:0 6px;word-break:break-word}
   .hero .sub{font-size:clamp(11px,3vw,13px);letter-spacing:.42em;color:var(--dim);margin:0;text-indent:.42em}
 
   #btn{position:absolute;left:50%;top:42%;width:36px;height:36px;margin:-18px 0 0 -18px;
@@ -163,7 +164,7 @@
   function layout() {
     parts.length = 0;
     placket.length = 0;
-    var scale = Math.min(W * 0.56, H * 0.92);
+    var scale = Math.min(W * (W < 520 ? 0.76 : 0.56), H * 0.9);
     var cx = W / 2, cy = H * 0.52;
 
     var ys = [-0.26, -0.135, -0.01, 0.115, 0.24];
